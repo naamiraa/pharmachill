@@ -112,6 +112,7 @@ def view_cart(request):
 
     try:
         cart = Cart.objects.get(
+            booking_id=booking_id,
             pasien_id=pasien_id,
             dokter_id=dokter_id,
             is_checked_out=False
