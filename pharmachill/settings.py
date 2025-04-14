@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-*p6-5o^77j8s_1_h&k@3i%qqv&)9*5-y3tljsa-h%u%85*=5*z
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1", 'host.docker.internal']
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", 'host.docker.internal', 'kelompok-59-medichill.pkpl.cs.ui.ac.id']
 
 
 # Application definition
@@ -131,6 +131,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CSRF_TRUSTED_ORIGINS = [
     "http://localhost:8001",
     "http://127.0.0.1:8001",
-    "http://medichill.local",  # kalau pakai
+    "http://medichill.local", 
+    "https://kelompok-59-pharmachill.pkpl.cs.ui.ac.id",
+    "https://kelompok-59-medichill.pkpl.cs.ui.ac.id"# kalau pakai
     
 ]
